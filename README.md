@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Rahul Sahu
-- 👀 I’m a Product Manager with a Laser Focus Vision for identifying customer problems.
-- 🌱 I like to code in my free time, and build automation solutions that can help maximize efficiency.
+- 👀 I’m a Product Growth Manager and former software engineer, with a laser focus vision for identifying customer problems.
+- 🌱 I like to code in my free time, and build automation solutions that can help maximize efficiency. I am also a competitive Bachata dancer.
 - 💞️ I write articles at https://medium.com/@rahul_sahu
 - 📫 How to reach me rahulsahu.blog@gmail.com
 
