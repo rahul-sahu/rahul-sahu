@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Rahul Sahu
-- 👀 I currently work at Amazon. I’m a Product Growth Manager and former software engineer, who loves solving developer problems.
+- 💼  I work at Amazon on growing technical products, and I was formerly a software engineer. 
 - 🌱 In my free time I build side projects which solve everyday problems, play chess and read on Anthropology and AI research.
-- 💼 Personal website.
+- 🧑‍💻 Personal website:  https://rahul-sahu.github.io/
 - ✍️ I write here: https://rahul-sahu.github.io/blog/
-- 📫 How to reach me rahulsahu.blog@gmail.com
