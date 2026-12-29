@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Rahul Sahu
-- 💼  I work at Amazon on growing technical products, and I was formerly a software engineer. 
+- 💼  I do Product GTM for Amazon's Agentic Primitives and Interfaces, and I was formerly a software engineer. 
 - 🌱 In my free time I build side projects which solve everyday problems, play chess and enjoy reading about Anthropology and AI research.
 - 🧑‍💻 Personal website:  https://rahul-sahu.github.io/
 - ✍️ I write here: https://rahul-sahu.github.io/blog/
